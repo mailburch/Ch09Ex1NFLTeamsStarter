@@ -4,6 +4,8 @@
     {
         public string ActiveConf { get; set; } = "all";
         public string ActiveDiv { get; set; } = "all";
+        public string Username { get; set; } = string.Empty;
+
         public Team Team { get; set; } = new Team();
         public List<Team> Teams { get; set; } = new List<Team>();
         public List<Conference> Conferences { get; set; } = new List<Conference>();

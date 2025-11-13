@@ -33,8 +33,10 @@
                 @if (count.HasValue)
                 {
                     <h5 class="bg-info p-2">
-                        <a asp-controller="Favorites" asp-action="Index" 
-                           class="text-white">My Favorite Teams</a>
+                        <a asp-controller="Favorites" asp-action="Index"
+                           class="text-white">
+                            @(Context.Session.GetString("name") ?? "My") Favorite Teams
+                        </a>
                         <span class="badge bg-light text-black">@count</span>
                     </h5>
                 }

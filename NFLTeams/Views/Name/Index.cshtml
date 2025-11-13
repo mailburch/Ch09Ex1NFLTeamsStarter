@@ -1,0 +1,19 @@
+﻿@model TeamsViewModel
+@using Microsoft.AspNetCore.Http
+
+<h2>Name Settings</h2>
+
+<form asp-action="Change" method="post">
+    <label>Enter Your Name:</label>
+    <input asp-for="Username" />
+    <button type="submit">Save</button>
+</form>
+
+<hr />
+
+<h3>Your Favorite Teams</h3>
+
+@foreach (var t in Model.Teams)
+{
+    <p>@t.Name (@t.TeamID)</p>
+}

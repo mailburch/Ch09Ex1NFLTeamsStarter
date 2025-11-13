@@ -1,7 +1,10 @@
 ﻿@model TeamsViewModel
-@{
-    ViewData["Title"] = "Favorites";
-}
+
+<h2>
+    @(string.IsNullOrEmpty(Model.Username)
+        ? "My Favorite Teams"
+        : Model.Username + "'s Favorite Teams")
+</h2>
 
 <div class="text-center">
     <h2>My Favorites</h2>
